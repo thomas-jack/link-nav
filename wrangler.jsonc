@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "link-nav",
+	"name": "arg0-nav",
 	"main": "worker/index.ts",
 	"compatibility_date": "2025-11-22",
 	// 静态资源：让 wrangler 帮你把 dist 目录当成 Static Assets 上传
